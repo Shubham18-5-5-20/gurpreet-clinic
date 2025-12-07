@@ -56,14 +56,19 @@ export default function Hero() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
                 >
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-gray-100 shadow-sm mb-6">
+                    <a
+                        href="https://www.google.com/search?q=Dr.+Gurpreet%E2%80%99s+Ultrasound+%26+X-ray+Clinic+Chandigarh"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-gray-100 shadow-sm mb-6 hover:shadow-md transition-shadow cursor-pointer"
+                    >
                         <div className="flex -space-x-1">
                             {[1, 2, 3, 4, 5].map((_, i) => (
                                 <Star key={i} size={12} className="fill-yellow-400 text-yellow-400" />
                             ))}
                         </div>
-                        <span className="text-xs font-medium text-muted-foreground">4.8 Rating (469+ Reviews)</span>
-                    </div>
+                        <span className="text-xs font-medium text-muted-foreground hover:text-primary transition-colors">4.8 Rating (469+ Reviews)</span>
+                    </a>
 
                     <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-[1.1] mb-6">
                         Precise Ultrasound & <span className="text-primary">X-ray.</span>

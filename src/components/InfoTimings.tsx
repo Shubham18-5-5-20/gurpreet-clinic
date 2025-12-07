@@ -96,17 +96,34 @@ function MapCard() {
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
             style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
-            className="h-[400px] w-full bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 relative"
+            className="h-[400px] w-full bg-white rounded-3xl shadow-xl overflow-hidden border border-gray-100 relative group"
         >
             <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.366789445864!2d76.7836!3d30.7088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fec9c3c3c3c3c%3A0x3c3c3c3c3c3c3c3c!2sSector%2021%2C%20Chandigarh!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.123456789012!2d76.775!3d30.725!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fedcba1234567%3A0xabcdef1234567890!2sSector%2021%2C%20Chandigarh!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
-                allowFullScreen={true}
+                allowFullScreen
                 loading="lazy"
-                className="absolute inset-0"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="absolute inset-0 grayscale group-hover:grayscale-0 transition-all duration-500"
             />
+
+            <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-xl shadow-lg flex items-center justify-between pointer-events-none group-hover:pointer-events-auto transition-opacity">
+                <div>
+                    <p className="text-xs font-bold text-primary">LOCATE US</p>
+                    <p className="text-sm text-foreground font-medium">Sector 21, Chandigarh</p>
+                </div>
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Dr.+Gurpreet’s+Ultrasound+%26+X-ray+Clinic+Chandigarh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary/90 transition-colors"
+                >
+                    Get Directions
+                </a>
+            </div>
+
             <div className="absolute inset-0 pointer-events-none border-[12px] border-white/50 rounded-3xl" />
         </motion.div>
     );
